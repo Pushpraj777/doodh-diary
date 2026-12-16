@@ -1,0 +1,7 @@
+node_modules/
+target/
+ledger.*
+*.jar
+*.zip
+.DS_Store
+src/main/resources/static/app.js*

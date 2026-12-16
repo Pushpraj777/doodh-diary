@@ -1,0 +1,1 @@
+{"scripts":{"build":"esbuild app.js --target=es2016 --bundle --minify --outfile=src/main/resources/static/app.js"},"dependencies":{"@angular/core":"19.2.15","@angular/compiler":"19.2.15","@angular/platform-browser":"19.2.15","@angular/common":"19.2.15","zone.js":"0.15.1","rxjs":"7.8.2","esbuild":"0.25.5"}}
